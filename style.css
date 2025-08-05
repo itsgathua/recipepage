@@ -1,12 +1,56 @@
 body {
     color: #1D1E18;
     background-color: #D9FFF5;
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
 }
 
+.navbar {
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    top: 0;
+    left: 0;
+    align-items: center;
+    width: 100%;
+    gap: 50%;
+    background-color: #AAD2BA;
+    z-index: 1000;
+    height: 40px;
+    border-bottom-left-radius: 3px;
+    border-bottom-right-radius: 3px;
+}
 
-.edu-sa-hand- {
-  font-family: "Edu SA Hand", cursive;
-  font-optical-sizing: auto;
-  font-weight: 500;
-  font-style: normal;
+.logo {
+    margin-left: 20px;
+}
+
+.nav-links {
+    display: flex;
+    color: #1D1E18;
+    margin-right: 30px;
+    gap: 15px;
+    
+    a:link{
+        color: #1D1E18;
+    }
+
+    a:visited {
+        color: #1D1E18;
+    }
+
+}
+
+button {
+    background-color: #AAD2BA;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.theme-btn {
+    margin-right: 30px;
 }
