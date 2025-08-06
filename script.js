@@ -8,3 +8,7 @@ function changeTheme() {
 themeBtn.addEventListener("click", () => {
     changeTheme();
 });
+
+addEventListener("keydown", (events) => {
+    if (events.key === "F2") changeTheme();
+});
