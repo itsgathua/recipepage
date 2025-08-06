@@ -5,6 +5,30 @@ body {
     font-optical-sizing: auto;
     font-weight: 500;
     font-style: normal;
+    transition: 0.3s ease;
+}
+
+body.dark-theme {
+    background-color: #1D1E18;
+    color: aliceblue;
+    .navbar{
+        background-color: #6B8F71;
+        button {
+            color: aliceblue;
+            background-color: #6B8F71;
+            a {
+                color: aliceblue;
+            }
+        }
+    }
+    main {
+        background-color: #6B8F71;
+    }
+    .logo{
+        a {
+            color: aliceblue;
+        }
+    }
 }
 
 .navbar {
@@ -24,8 +48,20 @@ body {
 }
 
 .logo {
+    color: #1D1E18;
     margin-left: 110px;
+    a {
+        text-decoration: none;
+    }
+    a:link{
+        color: #1D1E18;
+    }
+
+    a:visited {
+        color: #1D1E18;
+    }
 }
+
 
 .nav-links {
     display: flex;
@@ -116,4 +152,37 @@ main img {
 h3 {
     font-size: 30px;
     font-weight: 500;
+}
+
+h3{
+    margin-left: 20px;
+}
+
+.ingredients {
+    margin: 5px;
+}
+
+.procedure-list {
+    width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.page-conclusion {
+    display: flex;
+    justify-content: center;
+    margin: 80px;
+    margin-top: 20px;
+
+}
+
+.final-message{
+    text-align: center;
+    padding: 30px;
+    margin-bottom: 50px;
+}
+
+iframe {
+    border-radius: 15px;
 }
